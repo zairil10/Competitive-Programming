@@ -1,0 +1,14 @@
+// Attending a conference with many parallel sessions
+
+n talks
+time (s) and end at time (e)
+
+we may attend a set of talks as long no two of them overlap
+
+bnot allowed to attend a talk that starts at the exact moment the precious
+talks ends
+
+
+//Sort the time first
+
+
