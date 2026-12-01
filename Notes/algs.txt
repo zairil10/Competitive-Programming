@@ -1,0 +1,23 @@
+1) Brute force appraoch:
+  -> We can use either:
+    i) Permutation: Order Matters -> General Idea: n! possible permutation ->
+T(n) = O(n!)
+        - Classical Examples
+            a) Traveling Sales person -> the key idea on this problem is that
+we need to visit a specific seq of cities to minizme the distance
+            b) N-Queens - Placing iterms in specific ordered postions
+            c) String anagrams- -Testing every possible char order
+    ii) Combination(Subset): Order does not matter  2^n possible subset -> T(n)
+= O(2^n)
+        - Classical examples
+            a) 0/1 knapsack problems (idea: put it on the bag or leave it out)
+            b)Subset Sum Finding a group of numbers that add ip to a target)
+            c) Graph Coloring /independend tst (We are choosing whihc vertices
+belongs to a group)
+
+Question) When do we use iteartive apporach or recursive approach
+  ->According to the internet it is better to use iterative like checking
+subset size
+  -> recursive is better if we are doing backtracking or prunning or generatin
+g decision trees
+
