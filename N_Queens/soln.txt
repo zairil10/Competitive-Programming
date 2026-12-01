@@ -1,0 +1,12 @@
+\\ N queens puzzle
+  N x N chess board
+so no two queens attack each other
+
+or no tow squeens  share a row colun or diagnoal
+
+goal how many diticnt way there are to place the queens 
+
+N >= 4 not 3 since its not possible to habe 3 queens in a 3 x 3 grid
+
+
+
